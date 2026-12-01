@@ -45,5 +45,16 @@
     "image_position": 50,
     "image_layout": "left",
     "text": "Hallo Onkel Ronny :-)\n\nLiebe Grüße und bis Donnerstag"
+  },
+  {
+    "id": 6,
+    "priority": "normal",
+    "active": true,
+    "published_at": "2026-12-01",
+    "title": "test",
+    "image": null,
+    "image_position": 50,
+    "image_layout": "top",
+    "text": "test - ignorieren!!"
   }
 ]
