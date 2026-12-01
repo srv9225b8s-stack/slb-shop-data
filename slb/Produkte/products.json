@@ -195,6 +195,24 @@
       "isNew": false,
       "active": true,
       "bestelltage": null
+    },
+    {
+      "id": "kuchen3",
+      "category": "Kuchen",
+      "name": "Kirmeskuchen",
+      "description": "",
+      "image": "",
+      "price": 1.7,
+      "appPrice": null,
+      "source": "bbn",
+      "bbnArticleNumber": "3310",
+      "bbnName": "Kirmeskuchen",
+      "bbnGrossPrice": 1.7,
+      "recommended": false,
+      "recommendationOfDay": false,
+      "isNew": false,
+      "active": true,
+      "bestelltage": null
     }
   ]
 }
