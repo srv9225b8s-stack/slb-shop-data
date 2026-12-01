@@ -34,5 +34,16 @@
     "title": "Wichtiger Hinweis zur Abholung",
     "image": null,
     "text": "Bitte beachte bei deiner nächsten Bestellung die aktuellen Hinweise zur Abholung. Weitere Informationen findest du direkt in deiner Bestellung."
+  },
+  {
+    "id": 5,
+    "priority": "important",
+    "active": true,
+    "published_at": "2026-12-01",
+    "title": "Juhu!!",
+    "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/News/quatschbild-jpg.jpg",
+    "image_position": 50,
+    "image_layout": "left",
+    "text": "Hallo Onkel Ronny :-)\n\nLiebe Grüße und bis Donnerstag"
   }
 ]
