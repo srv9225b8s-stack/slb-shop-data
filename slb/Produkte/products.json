@@ -143,24 +143,6 @@
       "bestelltage": null
     },
     {
-      "id": "kuchen2",
-      "category": "Kuchen",
-      "name": "Qua Mo Ki",
-      "description": "",
-      "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/Produkte/kuchen2.jpg",
-      "price": 1.9,
-      "appPrice": 1.7,
-      "source": "bbn",
-      "bbnArticleNumber": "3525",
-      "bbnName": "Qua Mo Ki",
-      "bbnGrossPrice": 1.9,
-      "recommended": true,
-      "recommendationOfDay": false,
-      "isNew": false,
-      "active": true,
-      "bestelltage": null
-    },
-    {
       "id": "broetchen4",
       "category": "Brötchen",
       "name": "Feiertag Semmel",
