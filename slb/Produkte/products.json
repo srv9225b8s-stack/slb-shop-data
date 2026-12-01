@@ -125,24 +125,6 @@
       "active": true
     },
     {
-      "id": "broetchen3",
-      "category": "Brötchen",
-      "name": "DDR-Semmel",
-      "description": "test",
-      "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/Produkte/broetchen3.png",
-      "price": 0.9,
-      "appPrice": null,
-      "source": "bbn",
-      "bbnArticleNumber": "1002",
-      "bbnName": "DDR-Semmel",
-      "bbnGrossPrice": 0.9,
-      "recommended": false,
-      "recommendationOfDay": false,
-      "isNew": false,
-      "active": true,
-      "bestelltage": null
-    },
-    {
       "id": "kuchen3",
       "category": "Kuchen",
       "name": "Kirmeskuchen",
