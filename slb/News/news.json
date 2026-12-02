@@ -1,14 +1,5 @@
 [
   {
-    "id": 1,
-    "priority": "important",
-    "active": true,
-    "published_at": "2026-07-17",
-    "title": "Willkommen in der SLB Shop App",
-    "image": null,
-    "text": "Willkommen in der neuen SLB Shop App. Hier informieren wir dich künftig über Aktionen, neue Produkte und wichtige Hinweise rund um unsere Bäckerei."
-  },
-  {
     "id": 2,
     "priority": "important",
     "active": true,
