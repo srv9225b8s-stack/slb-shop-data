@@ -45,16 +45,5 @@
     "image_position": 50,
     "image_layout": "left",
     "text": "Hallo Onkel Ronny :-)\n\nLiebe Grüße und bis Donnerstag"
-  },
-  {
-    "id": 6,
-    "priority": "normal",
-    "active": true,
-    "published_at": "2026-12-02",
-    "title": "test",
-    "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/News/quatschbild-jpg.jpg",
-    "image_position": 50,
-    "image_layout": "top",
-    "text": "tst"
   }
 ]
