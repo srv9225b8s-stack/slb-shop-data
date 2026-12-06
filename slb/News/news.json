@@ -47,5 +47,16 @@
     "image_position": 50,
     "image_layout": "top",
     "text": "test"
+  },
+  {
+    "id": 7,
+    "priority": "normal",
+    "active": true,
+    "published_at": "2026-12-06",
+    "title": "2. Advent",
+    "image": null,
+    "image_position": 50,
+    "image_layout": "top",
+    "text": "Schönen 2. Advent!!"
   }
 ]
