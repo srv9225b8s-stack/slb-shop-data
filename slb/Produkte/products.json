@@ -141,6 +141,24 @@
       "isNew": false,
       "active": true,
       "bestelltage": null
+    },
+    {
+      "id": "kuchen2",
+      "category": "Kuchen",
+      "name": "Assietten m. Quark",
+      "description": "",
+      "image": "",
+      "price": 6,
+      "appPrice": null,
+      "source": "bbn",
+      "bbnArticleNumber": "3650",
+      "bbnName": "Assietten m. Quark",
+      "bbnGrossPrice": 6,
+      "recommended": false,
+      "recommendationOfDay": false,
+      "isNew": false,
+      "active": true,
+      "bestelltage": null
     }
   ]
 }
