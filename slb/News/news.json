@@ -47,5 +47,16 @@
     "image_position": 50,
     "image_layout": "top",
     "text": "Schönen 2. Advent!!"
+  },
+  {
+    "id": 8,
+    "priority": "important",
+    "active": true,
+    "published_at": "2026-12-11",
+    "title": "hallo",
+    "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/News/daaa28ee-d8bc-4c39-bec1-bab8febe12e9-jpg.jpg",
+    "image_position": 50,
+    "image_layout": "left",
+    "text": "test"
   }
 ]
