@@ -51,7 +51,7 @@
   {
     "id": 8,
     "priority": "normal",
-    "active": false,
+    "active": true,
     "published_at": "2026-12-12",
     "title": "Update verfügbar!! Jetzt Updaten!",
     "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/News/img-6626-png.png",
