@@ -1,5 +1,16 @@
 [
   {
+    "id": 8,
+    "priority": "normal",
+    "active": true,
+    "published_at": "2026-12-16",
+    "title": "Kurzer Test Push_news",
+    "image": null,
+    "image_position": 50,
+    "image_layout": "top",
+    "text": "Kurztest"
+  },
+  {
     "id": 2,
     "priority": "important",
     "active": true,
