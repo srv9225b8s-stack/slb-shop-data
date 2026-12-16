@@ -1,16 +1,5 @@
 [
   {
-    "id": 8,
-    "priority": "normal",
-    "active": true,
-    "published_at": "2026-12-12",
-    "title": "Neues Update verfügbar !!",
-    "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/News/img-6626-png.png",
-    "image_position": 50,
-    "image_layout": "top",
-    "text": "Neuestes Update: (1.0.0+68)\n\n- Ronny sein \"Klarna\" zum bezahlen ist integriert :-) 😂\n- Bestellungen lassen sich wieder direkt auf dem Handy unter \"Meine Bestellungen\" löschen\n- Push-Nachrichten öffnen direkt jetzt die Ereignisse in der App\n- Ladeanzeigen hinzugefügt\n\n\nhttps://testflight.apple.com/join/9fGXK8me\n\n--> oder über Testflight-App"
-  },
-  {
     "id": 2,
     "priority": "important",
     "active": true,
