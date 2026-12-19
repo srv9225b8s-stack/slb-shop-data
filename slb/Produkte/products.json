@@ -58,20 +58,6 @@
       }
     },
     {
-      "id": "broetchen2",
-      "category": "Brötchen",
-      "name": "Dinkelvollkornbrötchen",
-      "description": "Mit wertvollen Saaten und Körnern.",
-      "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/Produkte/broetchen.jpg",
-      "price": 0.95,
-      "appPrice": null,
-      "recommended": false,
-      "recommendationOfDay": true,
-      "isNew": false,
-      "active": true,
-      "bestelltage": null
-    },
-    {
       "id": "kuchen1",
       "category": "Kuchen",
       "name": "Apfelkuchen",
