@@ -1,5 +1,9 @@
 {
   "logo": "shop_logo.png",
   "logoHeight": 200,
-  "categories": {}
+  "categories": {
+    "Brötchen": {
+      "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/Produkte/Kategorien/broetchen.jpg"
+    }
+  }
 }
