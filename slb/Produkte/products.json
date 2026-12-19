@@ -151,7 +151,7 @@
       "category": "Brötchen",
       "name": "AKTION Unsere Schleizer",
       "description": "4 Schleizer zum vergünstigten Preis!",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/Produkte/broetchen3.jpg",
       "price": 1.8,
       "appPrice": null,
       "source": "bbn",
