@@ -159,6 +159,24 @@
       "isNew": false,
       "active": true,
       "bestelltage": null
+    },
+    {
+      "id": "broetchen3",
+      "category": "Brötchen",
+      "name": "AKTION Unsere Schleizer",
+      "description": "",
+      "image": "",
+      "price": 1.8,
+      "appPrice": null,
+      "source": "bbn",
+      "bbnArticleNumber": "1151",
+      "bbnName": "AKTION Unsere Schleizer",
+      "bbnGrossPrice": 1.8,
+      "recommended": false,
+      "recommendationOfDay": false,
+      "isNew": false,
+      "active": true,
+      "bestelltage": null
     }
   ]
 }
