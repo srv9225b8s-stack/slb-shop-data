@@ -181,7 +181,7 @@
       "bbnName": "Dinkel-Joghurtbrötchen",
       "bbnGrossPrice": 0.7,
       "recommended": false,
-      "recommendationOfDay": false,
+      "recommendationOfDay": true,
       "isNew": false,
       "active": true,
       "bestelltage": null
