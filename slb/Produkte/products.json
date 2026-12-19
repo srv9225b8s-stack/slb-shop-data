@@ -163,6 +163,24 @@
       "isNew": false,
       "active": true,
       "bestelltage": null
+    },
+    {
+      "id": "broetchen1",
+      "category": "Brötchen",
+      "name": "Unsere Schleizer",
+      "description": "",
+      "image": "",
+      "price": 0.6,
+      "appPrice": null,
+      "source": "bbn",
+      "bbnArticleNumber": "1150",
+      "bbnName": "Unsere Schleizer",
+      "bbnGrossPrice": 0.6,
+      "recommended": false,
+      "recommendationOfDay": false,
+      "isNew": false,
+      "active": true,
+      "bestelltage": null
     }
   ]
 }
