@@ -1,5 +1,16 @@
 [
   {
+    "id": 8,
+    "priority": "important",
+    "active": true,
+    "published_at": "2026-12-21",
+    "title": "Neues Update! Version 1.0.0+80",
+    "image": "https://raw.githubusercontent.com/srv9225b8s-stack/slb-shop-data/main/slb/News/img-6626-png.png",
+    "image_position": 50,
+    "image_layout": "top",
+    "text": "Neue Versin Verfügbar!!\nNeu:\n- Push-Benachrichtigung für jeden Kunden persönlich (andere bekommen keine Meldung wenn Bestellung nicht betroffen ist) wenn Bestellung per Büro storniert wurde\n- Neue Features/Design im Benutzerprofil --> Werde SLB-Ikone!!\n--> ein mal Prämien eingelöst --> nicht weiter möglich --> einlösung in Filiale über NFC\n- Bilder in Kategorie Brötchen angepast\n- Aktion Unsere Schleizer aus BBN übernommen und für App üernommen \n- viele kleine Fehlerbehebungen"
+  },
+  {
     "id": 2,
     "priority": "important",
     "active": true,
